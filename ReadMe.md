@@ -1,21 +1,58 @@
-# 💫 About Me:
-🔭 I’m currently working on Machine Learning projects and strengthening my problem-solving skills.<br><br>👯 I’m looking to collaborate on Python, Machine Learning, AI and Data Science projects.<br><br>🤝 I’m looking for help with Machine Learning, Deep Learning and real-world AI applications.<br><br>🌱 I’m currently learning Python, Data Structures & Algorithms, Machine Learning, and Data Science.<br><br>💬 Ask me about Python, SQL, Machine Learning and AI.<br><br>⚡ Fun fact: I believe in learning by building projects and solving real-world problems.
+## YuvaIntern Machine Learning Winter Internship
 
+Machine Learning Winter Internship on YuvaIntern (22 December 2026 – 19 January 2027), completed over four weekly tasks using Python, pandas, matplotlib, seaborn and scikit-learn in Google Colab.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ambhikashyap) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/aman-kasaudhan-499121360/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:amankasoudhan2003@gmail.com) 
+## Dataset
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=%white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=plastic&logo=markdown&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=%white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=plastic&logo=streamlit&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=plastic&logo=postman&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=plastic&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=plastic&logo=gitlab&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=plastic&logo=streamlit&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=plastic&logo=anaconda&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=plastic&logo=apachespark&logoColor=black) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=plastic&logo=nVIDIA&logoColor=green) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=plastic&logo=apache&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=plastic&logo=supabase&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=plastic&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=plastic&logo=adobe&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=plastic&logo=adobe%20photoshop&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=plastic&logo=testing-library&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=plastic&logo=cisco&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=AmbhiKashyap&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=AmbhiKashyap&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=AmbhiKashyap&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+The classic **Titanic passenger dataset** (891 passengers, 12 columns), loaded from a publicly accessible CSV:
+https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=AmbhiKashyap&theme=tokyonight&no-frame=false&no-bg=true&margin-w=4)
+The goal is to predict whether a passenger survived (`Survived`: 1 = survived, 0 = did not survive). Overall, 342 passengers (38.4%) survived.
 
----
-[![](https://komarev.com/ghpvc/?username=AmbhiKashyap&icon=0&color=0)](https://visitcount.itsvg.in)
+## Week 1: Explore a Dataset
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Loaded the dataset with pandas and inspected its shape (891 rows × 12 columns), column types, missing values (Cabin missing for 687 passengers, Age for 177, Embarked for 2) and basic statistics. Created four charts: age distribution by survival, survival rate by passenger class and sex, fare distribution by class, and a correlation heatmap.
+
+Key findings: women survived far more often than men (74.2% vs 18.9%), first-class passengers survived most (63.0% vs 47.3% in second class and 24.2% in third), and passenger class and fare were the numeric columns most strongly correlated with survival.
+
+- Notebook: `week1_explore_dataset.ipynb`
+- Colab: https://colab.research.google.com/drive/1XMpsqasX-anTk3lqhp4p81QLuzAcB59k
+
+## Week 2: Prepare the Data
+
+Dropped unhelpful columns (`PassengerId`, `Name`, `Ticket`, and `Cabin`, which was 77% missing), filled missing `Age` values with the training-set median (28.5) and missing `Embarked` values with the mode (S), one-hot encoded `Sex` and `Embarked`, and scaled the numeric columns (`Age`, `Fare`, `SibSp`, `Parch`) with `StandardScaler`. Split the data into training and testing sets (80/20, stratified): 712 training rows and 179 testing rows, keeping a similar survival rate in both (38.3% and 38.5%).
+
+Five most important features chosen: `Sex`, `Pclass`, `Fare`, `Age` and `SibSp`.
+
+- Notebook: `week2_prepare_the_data.ipynb`
+- Colab: https://colab.research.google.com/drive/17xkDe7A_NoMjRb8iboXjc8hRGyTiqigU
+
+## Week 3: Train Two Models
+
+Trained two scikit-learn models inside a preprocessing pipeline fitted only on the training data: Logistic Regression and Random Forest (300 trees). Evaluated both on the unseen test set:
+
+| Model | Accuracy | Precision | Recall | F1-score | ROC-AUC |
+|---|---|---|---|---|---|
+| Logistic Regression | 80.4% | 79.3% | 66.7% | 72.4% | 84.4% |
+| Random Forest | 81.0% | 78.7% | 69.6% | 73.8% | 83.2% |
+
+Random Forest was narrowly better overall, with higher accuracy, recall and F1-score, while Logistic Regression had slightly higher precision and ROC-AUC.
+
+- Notebook: `week3_train_two_models.ipynb`
+- Colab: https://colab.research.google.com/drive/1ssC76asb9C3UXg_og4AOeR3oXoQcBw1C
+
+## Week 4: Improve and Present
+
+Tried two ways to improve the Random Forest model:
+
+1. **Hyperparameter tuning** with `GridSearchCV` (best: 500 trees, max depth 12, minimum samples per leaf 2). Test accuracy rose slightly to 81.6%, but recall and F1-score dipped slightly, so tuning did not clearly help.
+2. **Feature engineering**: added `FamilySize` (SibSp + Parch + 1) and `IsAlone`. This gave the best result: **81.6% accuracy and 74.4% F1-score** on the test set, so it was chosen as the final model.
+
+Feature importance showed that fare, age, sex and passenger class were the strongest signals for survival, matching the Week 1 exploration.
+
+- Notebook: `week4_improve_and_present.ipynb`
+- Colab: https://colab.research.google.com/drive/1tMvbGJMpFLW_SxlbeOp5aHuEMatGs44Z
+
+## Tools Used
+
+Python, pandas, NumPy, matplotlib, seaborn, scikit-learn, Google Colab, GitHub.
